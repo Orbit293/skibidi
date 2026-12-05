@@ -10,7 +10,7 @@ getgenv().Depart = {
         ["PINGBASED"] = false,
         ["PredictionValue"] = 0.143214443,
         ["Radius"] = 150,
-        ["AirPrediction"] = 0.14633
+        ["AirPrediction"] = 0.1463
     },
     ["AimbotCamlock"] = {
         ["Smoothness"] = 0.350,
